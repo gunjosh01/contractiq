@@ -1,0 +1,14 @@
+SERVICES AGREEMENT
+This Agreement is by and between Initech Inc. and Vendor Partners LLC.
+1. Services
+The Provider shall deliver software development services as described in each statement of work.
+2. Fees and Payment
+The Client shall pay fees of $12,000 per month. Invoices are payable within 45 days of receipt. Late payments accrue interest at 1.5% per month.
+3. Term and Renewal
+The initial term is 12 months and this Agreement renews automatically for successive one year terms unless either party gives 60 days notice.
+4. Intellectual Property
+The Client shall own all work product. The Provider assigns all intellectual property and inventions created under this Agreement.
+5. Limitation of Liability
+Provider's total liability shall not exceed the fees paid in the preceding 12 months.
+6. Changes
+The Provider reserves the right to modify these terms at any time without notice.

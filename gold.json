@@ -1,0 +1,10 @@
+{"contracts": {"sample_employment_A.txt": [
+  ["How many days notice must the employee give?", "4"], ["What is the salary?", "2"], ["Is there a non-compete?", "5"],
+  ["Is confidential information protected after employment?", "3"], ["Does the contract renew automatically?", "1"], ["Who is liable for losses?", "6"]],
+ "sample_nda.txt": [
+  ["How long does the confidentiality obligation last?", "3"], ["What are the damages for breach?", "4"], ["Which law governs the agreement?", "5"],
+  ["How can either party terminate?", "6"], ["What counts as confidential information?", "1"]],
+ "sample_service.txt": [
+  ["How much are the monthly fees?", "2"], ["When must invoices be paid?", "2"], ["How do I stop the automatic renewal?", "3"],
+  ["Who owns the work product?", "4"], ["Is there a cap on liability?", "5"], ["Can the provider change the terms?", "6"]]},
+ "negatives": ["Who won the football world cup in 1998?", "What is the capital of Australia?", "How do I bake sourdough bread?", "What is the price of bitcoin today?", "Explain quantum entanglement"]}
